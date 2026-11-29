@@ -107,7 +107,7 @@ I treat every discipline the same way: sketch fast, kill darlings early, polish 
 &nbsp;&nbsp;·&nbsp;&nbsp;
 [`ahmadnabalfalah@gmail.com`](mailto:Ausartal@users.noreply.github.com)
 &nbsp;&nbsp;·&nbsp;&nbsp;
-[`http://ahmadnabalfalah.my.id/`](http://ahmadnabalfalah.my.id/)
+[`ahmadnabalfalah.my.id`](http://ahmadnabalfalah.my.id/)
 &nbsp;&nbsp;·&nbsp;&nbsp;
 [`linkedin.com/in/ahmadnabalfalah`](linkedin.com/in/ahmadnabalfalah)
 
