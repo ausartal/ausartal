@@ -103,10 +103,12 @@ I treat every discipline the same way: sketch fast, kill darlings early, polish 
 
 <div align="center">
 
-[`github.com/ausartal`](https://github.com/ausartal)
+[`www.linkedin.com/in/ahmadnabalfalah`](www.linkedin.com/in/ahmadnabalfalah)
 &nbsp;&nbsp;·&nbsp;&nbsp;
 [`ahmadnabalfalah@gmail.com`](mailto:Ausartal@users.noreply.github.com)
 &nbsp;&nbsp;·&nbsp;&nbsp;
 [`http://ahmadnabalfalah.my.id/`](http://ahmadnabalfalah.my.id/)
+&nbsp;&nbsp;·&nbsp;&nbsp;
+[`github.com/ausartal`](https://github.com/ausartal)
 
 </div>
